@@ -1,0 +1,64 @@
+{
+  "info": {
+    "_postman_id": "4941d7d1-f081-4154-9c8c-37a77da3ac3b",
+    "name": "Calculator-api",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "19563550",
+    "_collection_link": "https://go.postman.co/collection/19563550-4941d7d1-f081-4154-9c8c-37a77da3ac3b?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "sum",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "division",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "multiplication",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "subtraction",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/subtraction?a=10&b=3",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "subtraction"
+          ],
+          "query": [
+            {
+              "key": "a",
+              "value": "10"
+            },
+            {
+              "key": "b",
+              "value": "3"
+            }
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
